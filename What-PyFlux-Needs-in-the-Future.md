@@ -7,7 +7,6 @@
 - Ensembling methods
 - Online parameter estimation
 - Markov blankets for models (for BBVI)
-- Further distributions for GAS (Binomial, Gamma, Negative Binomial)
 - Cyclical components for state space models
 - Multivariate GAS models
 - Copula models
