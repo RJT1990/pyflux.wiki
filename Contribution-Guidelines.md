@@ -1,4 +1,4 @@
-In it's short life so far, PyFlux has been a personal project of mine (@RJT1990), but I would now like to be more forthright and welcoming of community contributions. In particular, contributions that achieve the following are very much needed:
+In its short life so far, PyFlux has been a personal project of mine (@RJT1990), but I would now like to be more forthright and welcoming of community contributions. In particular, contributions that achieve the following are very much needed:
 
 * **Contributions that improve estimation of models** - in particular, better starting values, or a pre-optimization stage that finds good starting values for model fitting.
 
