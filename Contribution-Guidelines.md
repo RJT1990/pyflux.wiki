@@ -15,7 +15,7 @@ Because this is a new project, my suggested guidelines for contributions are ext
 * If you are adding a new feature, then please amend documentation (or write new documentation to accompany the feature).
 * New model types that are amenable to multiple types of estimation are to be preferred over those that require very specific estimation procedures.
 
-More generally, if you would like the chance to be a core contributor to the project, please reach out to me by DM on Twitter. I'm very willing to hand out responsibilities if you want experience managing a project.
+More generally, if you would like the chance to be a core developer or maintainer of the project, please reach out to me by DM on Twitter. I'm very willing to hand out responsibilities if you want experience managing a project.
 
 Thanks for your interest, and happy Pythoning!
 
