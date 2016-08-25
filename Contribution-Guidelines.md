@@ -1,4 +1,4 @@
-In its short life so far, PyFlux has been a personal project of mine (@RJT1990), but I would now like to be more forthright and welcoming of community contributions. I have worked alone on this project in spare time since March 2016, and it's a tough balancing act alongside a full-time job and other commitments. The library is getting better every month but the existing models still need a lot of refinement and speed improvements. So I believe the community can really help out with this and lend expertise to make the library even better  - my strengths are still in research rather than software development.
+In its short life so far, PyFlux has been a personal project of mine (Twitter: @rosstaylor90), but I would now like to be more forthright and welcoming of community contributions. I have worked alone on this project in spare time since March 2016, and it's a tough balancing act alongside a full-time job and other commitments. The library is getting better every month but the existing models still need a lot of refinement and speed improvements. So I believe the community can really help out with this and lend expertise to make the library even better  - my strengths are still in research rather than software development.
 
 In particular, contributions that achieve the following are very much needed:
 
@@ -15,7 +15,7 @@ Because this is a new project, my suggested guidelines for contributions are ext
 * If you are adding a new feature, then please amend documentation (or write new documentation to accompany the feature).
 * New model types that are amenable to multiple types of estimation are to be preferred over those that require very specific estimation procedures.
 
-More generally, if you would like the chance to be a core contributor to the project, please reach out to me by DM on Twitter (handle: @RJT1990). I'm very willing to hand out responsibilities if you want experience managing a project.
+More generally, if you would like the chance to be a core contributor to the project, please reach out to me by DM on Twitter. I'm very willing to hand out responsibilities if you want experience managing a project.
 
 Thanks for your interest, and happy Pythoning!
 
