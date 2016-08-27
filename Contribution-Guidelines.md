@@ -2,7 +2,7 @@ In its short life so far, PyFlux has been a personal project of mine (Twitter: @
 
 In particular, contributions that achieve the following are very much needed:
 
-* **Contributions that improve performance** - for example, further Cythonization, or more basic optimizations that might be lurking in the code in some places. Time series models tend to involve more recursions - so are by their nature slower than many non-sequential model types - but nevertheless, there is still a lot of potential for performance improvements in the existing library.
+* **Contributions that improve performance** - for example, further Cythonization, or more basic optimizations that might be lurking in the code in some places. Time series models tend to involve more recursions - so are by their nature slower than many non-sequential model types - but nevertheless, there is still a lot of potential for performance improvements in the library.
 
 * **Contributions that improve estimation of models** - in particular, better starting values, or more effective pre-optimization stages. 
 
