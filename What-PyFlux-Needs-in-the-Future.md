@@ -4,7 +4,6 @@
 
 - Sparse Gaussian Processes
 - Gaussian Process State Space Models
-- Ensembling methods
 - Online parameter estimation
 - Markov blankets for models (for BBVI)
 - Cyclical components for state space models
